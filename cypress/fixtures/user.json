@@ -1,0 +1,7 @@
+{
+  "role": "talent",
+  "dashboardPath": "/dashboard",
+  "jobBoardPath": "/jobs",
+  "profilePath": "/profile",
+  "applicationsPath": "/applications"
+}
